@@ -8,3 +8,6 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+
+# Personal resume files
+day5/resumes/*.pdf
