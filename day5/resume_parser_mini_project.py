@@ -1,9 +1,9 @@
 import os
 import time
 from pathlib import Path
-from dotenv import load_dotenv
-from groq import Groq
-from pydantic import BaseModel, Field
+from dotenv import load_dotenv # pyright: ignore[reportMissingImports]
+from groq import Groq # pyright: ignore[reportMissingImports]
+from pydantic import BaseModel, Field # pyright: ignore[reportMissingImports]
 
 load_dotenv()
 my_api_key=os.getenv("GROQ_API_KEY")
@@ -238,8 +238,8 @@ def parse_resume(resume_text):
     return resume
 
 
-from pypdf import PdfReader
-from docx import Document
+from pypdf import PdfReader # pyright: ignore[reportMissingImports]
+from docx import Document # pyright: ignore[reportMissingImports]
 def read_pdf(file_path):
     reader = PdfReader(file_path)
     text = ""
