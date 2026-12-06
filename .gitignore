@@ -1,13 +1,22 @@
+
+# Environment variables and API keys
 .env
 .env.*
 !.env.example
 **/.env
 **/.env.*
 !**/.env.example
-__pycache__/
-*.py[cod]
+
+# Python virtual environments
 .venv/
 venv/
 
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# VS Code settings
+.vscode/
+
 # Personal resume files
-day5/resumes/*.pdf
+week1/day5/resumes/*.pdf
